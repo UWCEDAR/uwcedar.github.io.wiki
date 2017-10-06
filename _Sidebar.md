@@ -1,8 +1,8 @@
-# Home
+# [Home](https://github.com/UWCEDAR/uwcedar.github.io/wiki)
 # Grad Students
-* Research Topics
-* Projects
+* [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Research)
+* [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
 # Undergrad Students
-* Research Topics
-* Projects
-# Industrial Affiliates
+* [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Research)
+* [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Projects)
+# [Industrial Affiliates](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Industrial-Affiliates)
