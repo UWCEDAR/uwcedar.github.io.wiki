@@ -1,13 +1,30 @@
-# Welcome to the CEDAR Wiki!
-This is a collaborative knowledge share / starting point for the Cybersecurity Education And Research (CEDAR) Center Lab.
-Projects that reach substantial maturity will roll over into the public facing site located at http://uwyo.edu/CEDAR
+# Welcome to the CEDAR Lab
+Director, Dr.[Mike Borowczak]
 
 ## Graduate Students
 
+### Current
+1. [Rafer Cooley], PhD Student
+1. [Shaya Wolf], MS Student
+1. [Fiona Moss], MS Student
+1. [Rasana Manandhar], MS Student
+
 ## Undergraduate Students
-* Are you a student interested in doing undergraduate research or an undergraduate internship with CEDAR?
+1. [Richard Yang], BS Computer Science and Computer Engineering, 2017; Stanford PhD Student
+1. [Adrian T Barberis],BS Computer Science, 2018 (expected)
+1. [Jacob Wild], BS Computer Science, 2018 (expected)
+1. [Danny E Radosevich], BS Computer Science
+1. [Wyatt Kevin Emery], BS Computer Science
+1. [Alejandro Bermudez], BS Computer Science
+
+**How do I get my name on that list?**
+* Are you a student interested in doing research or an internship with CEDAR?
 * Did you do a project or research paper in class but need help to take it further as a publication, Open Source, or Commercial project?
 * Did you do (or have an idea for) a capstone project but need more direction?
+
+## Interested in Joining the CEDAR Research Lab?
+Send a current CV/Resume and interest statement to Dr. Mike Borowczak (first.last @ uwyo.edu).
+
 
 ## Industrial Affiliates
 * Looking for the best and brightest?
