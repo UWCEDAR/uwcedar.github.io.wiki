@@ -1,6 +1,8 @@
 This is the wiki page for research concerning S-CHIRP extension for IEEE Potentials.
-**Due: January 14th**
+
 **Securing Communication in Peer-to-Peer Networks: Enabling Consensus and Overlapping Cliques**
+
+**Due: January 14th**
 
 We need:
 1. [ ] A better literature survey - what communication mechanisms exist for peer to peer networks (not the protocols, but the actual communication order between peers)
