@@ -2,7 +2,7 @@
 # Grad Students
 * [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Research)
 * [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
-  * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects#schirp)
+  * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/S-CHIRP)
 # Undergrad Students
 * [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Research)
 * [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Projects)
