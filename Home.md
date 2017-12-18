@@ -1,6 +1,11 @@
 # Welcome to the CEDAR Lab
 Director, Dr. [Mike Borowczak](people_Mike_Borowczak)
 
+The Cybersecurity Education And Research (CEDAR) Laboratory is the research arm of a multi-faceted Cybersecurity initiative at the University of Wyoming housed in the College of Engineering and Applied Sciences, Computer Science Department. The lab is currently comprised of Director, Dr. Mike Borowczak, four Graduate Students, and five Undergraduate Students. Our work focuses on:
+1. security in peer-to-peer environments: Blockchain, IoT, 
+2. advanced multi-factor authentication mechanisms, and 
+3. AI/ML for Feature Extraction in Cybersecurity Data.
+
 ## Graduate Students
 
 ### Current
