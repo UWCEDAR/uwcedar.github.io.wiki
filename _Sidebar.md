@@ -3,9 +3,9 @@
 * [Current Work](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Current-Work)
   * [Extending TOR](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Paper-ToR-Browser-Upgrade)
   * [Hardware Consensus](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Distributed-Consensus-Hardware-Systems)
-  * []()
-* [Graduate Research Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
   * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/S-CHIRP)
+* [Graduate Research Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
+  * [ML for Steganography] 
 # Undergrad Students
 * [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Research)
 * [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Projects)
