@@ -28,11 +28,13 @@ Director, Dr. [Mike Borowczak](people_Mike_Borowczak)
 * Did you do (or have an idea for) a capstone project but need more direction?
 
 ## Interested in Joining the CEDAR Research Lab?
-Send a current CV/Resume and interest statement to Dr. Mike Borowczak (first.last @ uwyo.edu).
+Send a current CV/Resume and statement of interest (2 page max) to Dr. Mike Borowczak (first.last @ uwyo.edu), make sure to state if you are an undergraduate or graduate student.
 
 
 ## Industrial Affiliates
-* Looking for the best and brightest?
-* Have an idea for a capstone project?
-* Need longer term research conducted?
-* Looking for unique skill sets in cybersecurity?
+Are you or your company:
+* looking for an advanced research project, but don't have the bandwidth to support the work internally? 
+* looking for the best and brightest (to recruit or evaluate)?
+* trying to develop an smaller scoped capstone project (2 semester, multi-student project)?
+* looking for unique skill sets in cybersecurity?
+We would be happy to help - contact  Dr. Mike Borowczak (first.last @ uwyo.edu). Also, don't forget to ask us about our matching funds for post-doctoral Work (you pay 20K, we pay 20K).
