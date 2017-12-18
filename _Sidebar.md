@@ -1,9 +1,9 @@
 # [Home](https://github.com/UWCEDAR/uwcedar.github.io/wiki)
 # Grad Students
-* [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Research)
-* [Current Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
-  * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/S-CHIRP)
+* [Current Work](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Current-Work)
   * [Extending TOR](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Paper-ToR-Browser-Upgrade)
+* [Graduate Research Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
+  * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/S-CHIRP)
 # Undergrad Students
 * [Research Topics](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Research)
 * [Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Undergrad-Projects)
