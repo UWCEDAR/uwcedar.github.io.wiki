@@ -2,6 +2,8 @@
 # Grad Students
 * [Current Work](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Current-Work)
   * [Extending TOR](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Paper-ToR-Browser-Upgrade)
+  * [Hardware Consensus](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Distributed-Consensus-Hardware-Systems)
+  * []()
 * [Graduate Research Projects](https://github.com/UWCEDAR/uwcedar.github.io/wiki/Graduate-Projects)
   * [SCHIRP](https://github.com/UWCEDAR/uwcedar.github.io/wiki/S-CHIRP)
 # Undergrad Students
